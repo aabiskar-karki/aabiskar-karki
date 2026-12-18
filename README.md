@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Aabiskar Karki 👋
 
-<!--
-**karkiaabiskar1-glitch/karkiaabiskar1-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical Engineering & Information Technology student (B.Eng.) at **RWU Hochschule Ravensburg-Weingarten**, Germany.
+I focus on **embedded systems** – low-level C, assembly, microcontrollers and FPGAs – and work as a working student in CNC manufacturing.
 
-Here are some ideas to get you started:
+🔎 **Looking for:** a 6-month mandatory internship (*Pflichtpraktikum / Praxissemester*) in embedded systems or electronics development, starting **March 2027**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔧 Projects
+
+| Project | What it shows | Stack |
+|---|---|---|
+| [ARMv8-BareMetal-C-Routines](https://github.com/karkiaabiskar1-glitch/ARMv8-BareMetal-C-Routines) | Load/store addressing, NZCV flag evaluation, bit manipulation and matrix addition in ARMv8 assembly called from C, verified in GDB | C, ARMv8 Assembly, GCC, GDB, Raspberry Pi 3 |
+| [FPGA-VHDL-Logic-Design](https://github.com/karkiaabiskar1-glitch/FPGA-VHDL-Logic-Design) | Combinational logic, clock division, a bit-pattern generator and a three-block FSM for PWM LED dimming | VHDL, Lattice FPGA (IcoBoard) |
+| [minishell](https://github.com/karkiaabiskar1-glitch/minishell) | A small UNIX shell: process creation with `fork()`/`execvp()` | C, Linux |
+| EFM8BB52 BarGraph *(coming soon)* | LED bar graph on an 8051-based Silicon Labs MCU, controlled over UART | C, Silicon Labs EFM8 |
+| Drone *(team project, until 01/2027)* | Hardware build, programming and testing | – |
+
+### 🛠️ Tech
+- **Languages:** C · C++ · VHDL · ARMv8 Assembly · Python (basics)
+- **Hardware:** Silicon Labs EFM8 · Raspberry Pi · Lattice FPGA · UART
+- **Tools:** Linux · GCC · GDB · Make · Git · KiCad · LTspice
+
+### 🌍 Languages
+Nepali (native) · English (C1, IELTS) · German (A2, B1 exam 02/2027)
+
+### 📫 Contact
+karkiaabiskar1@gmail.com · Weingarten, Germany
